@@ -795,6 +795,7 @@ main {
 
 .highlight-box img {
   width: 100%;
+  aspect-ratio: 16 / 10;
   object-fit: cover;
   border-top-left-radius: 1.2rem;
   border-top-right-radius: 1.2rem;
