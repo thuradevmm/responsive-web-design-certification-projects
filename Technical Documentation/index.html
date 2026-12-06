@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Technical Documentation</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav id="navbar">
+      <header>CoreDocs<span>v2.4</span></header>
+      <div class="nav-link-container">
+        <a class="nav-link" href="#01_Introduction"><span>01</span> Introduction</a>
+        <a class="nav-link" href="#02_Installation"><span>02</span> Installation</a>
+        <a class="nav-link" href="#03_Configuration"><span>03</span> Configuration</a>
+        <a class="nav-link" href="#04_API_Reference"><span>04</span> API Reference</a>
+        <a class="nav-link" href="#05_Deployment"><span>05</span> Deployment</a>
+      </div>
+    </nav>
+
+    <main id="main-doc">
+      <section class="main-section" id="01_Introduction">
+        <!-- <header><span class="num-highlight">01</span>Introduction</header> -->
+        <header>01 Introduction</header>
+        <div class="description-container">
+          <p>
+            The CoreDocs SDK provides a lightweight, type-safe interface for interacting with
+            distributed cloud services. Built with zero external runtime dependencies, it ensures
+            predictable performance across serverless and containerized workloads.
+          </p>
+          <p>
+            Its modular architecture separates transport, authentication, and retry logic into
+            composable middleware layers, allowing teams to extend behavior without modifying core
+            client internals.
+          </p>
+        </div>
+        <div class="code-container">
+          <button>Copy</button>
+          <pre>
+            <code>
+import { CoreClient } from '@acme/sdk';
+const client = new CoreClient();</code>
+          </pre>
+        </div>
+        <ul>
+          <li>
+            <span class="bold">Zero-dependency core:</span> Minimal bundle footprint under 12KB
+            gzipped.
+          </li>
+          <li>
+            <span class="bold">Automatic retries:</span> Built-in exponential backoff for transient
+            network failures.
+          </li>
+          <li>
+            <span class="bold">Full TypeScript support:</span> End-to-end type inference for
+            requests and responses.
+          </li>
+        </ul>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="main-section" id="02_Installation">
+        <!-- <header><span class="num-highlight">02</span>Installation</header> -->
+        <header>02 Installation</header>
+        <div class="description-container">
+          <p>
+            The SDK requires Node.js 18.0.0 or higher and supports both ESM and CommonJS module
+            resolution. Ensure your package manager is up to date before installing.
+          </p>
+          <p>
+            Install the package directly from the public registry using your preferred JavaScript
+            package manager.
+          </p>
+        </div>
+        <div class="code-container">
+          <button>Copy</button>
+          <pre>
+            <code>
+npm install @acme/sdk</code>
+          </pre>
+        </div>
+        <ul>
+          <li><span class="bold">Node.js:</span> Versions 18 LTS, 20 LTS, and 22+</li>
+          <li>
+            <span class="bold">Edge Runtimes:</span> Cloudflare Workers, Vercel Edge, and Deno
+          </li>
+          <li>
+            <span class="bold">Browsers:</span> Modern evergreen browsers with native Fetch API
+          </li>
+        </ul>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="main-section" id="03_Configuration">
+        <!-- <header><span class="num-highlight">03</span>Configuration</header> -->
+        <header>03 Configuration</header>
+        <div class="description-container">
+          <p>
+            Client instances can be configured via constructor options or standard environment
+            variables. Explicit constructor parameters always take precedence over environment
+            defaults.
+          </p>
+          <p>
+            Store sensitive credentials such as API keys in environment variables rather than
+            committing them to source control.
+          </p>
+        </div>
+        <div class="code-container">
+          <button>Copy</button>
+          <pre>
+            <code>
+const client = new CoreClient({
+  apiKey: process.env.API_KEY,
+  timeout: 5000
+});</code>
+          </pre>
+        </div>
+        <ul>
+          <li>
+            <span class="highlight">apiKey</span> — Secret token used for bearer authentication.
+          </li>
+          <li>
+            <span class="highlight">timeout</span> — Request timeout threshold in milliseconds
+            (default: 10000).
+          </li>
+          <li>
+            <span class="highlight">retries</span> — Maximum number of automatic retry attempts
+            (default: 3).
+          </li>
+        </ul>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="main-section" id="04_API_Reference">
+        <!-- <header><span class="num-highlight">04</span>API Reference</header> -->
+        <header>04 API Reference</header>
+        <div class="description-container">
+          <p>
+            All client methods return a standardized Promise resolving to a typed response envelope
+            containing <span class="highlight">data</span>, <span class="highlight">status</span>,
+            and <span class="highlight">headers</span>.
+          </p>
+          <p>
+            Network and HTTP 4xx/5xx errors throw a structured
+            <span class="highlight">CoreError</span> instance with machine-readable error codes.
+          </p>
+        </div>
+        <div class="code-container">
+          <button>Copy</button>
+          <pre>
+            <code>
+const res = await client.fetch('/v1/status');
+console.log(res.data);</code>
+          </pre>
+        </div>
+        <ul>
+          <li>
+            <span class="highlight">client.fetch(path, options)</span> — Executes a typed HTTP
+            request against the configured base URL.
+          </li>
+          <li>
+            <span class="highlight">client.stream(path, onChunk)</span> — Opens a Server-Sent Events
+            stream for real-time updates.
+          </li>
+          <li>
+            <span class="highlight">client.health()</span> — Verifies connectivity and API key
+            validity.
+          </li>
+        </ul>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="main-section" id="05_Deployment">
+        <!-- <header><span class="num-highlight">05</span>Deployment</header> -->
+        <header>05 Deployment</header>
+        <div class="description-container">
+          <p>
+            Before deploying to production, compile your TypeScript sources and verify that all
+            required environment variables are provisioned in your target runtime.
+          </p>
+          <p>
+            The SDK is tree-shakeable by default, ensuring unused modules are stripped during the
+            production bundling step.
+          </p>
+        </div>
+        <div class="code-container">
+          <button>Copy</button>
+          <pre>
+            <code>
+npm run build && npm run start</code>
+          </pre>
+        </div>
+        <ul>
+          <li>
+            Set <span class="highlight">NODE_ENV=production</span> to enable optimized connection
+            pooling.
+          </li>
+          <li>
+            Rotate <span class="highlight">API_KEY</span> credentials on a regular 90-day schedule.
+          </li>
+          <li>
+            Monitor <span class="highlight">429</span> rate-limit responses via your observability
+            pipeline.
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
