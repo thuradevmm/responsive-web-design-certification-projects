@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Inventory App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <main>
+        <div class="main-heading">
+          <p>CURATED READING INDEX</p>
+          <h1>Book Inventory</h1>
+          <p>
+            An organized catalog tracking reading progress, thematic genres, active statuses, and
+            curated three-point ratings.
+          </p>
+        </div>
+        <div class="table-wrapper">
+          <div class="table-top-bar-content">
+            <p>Book Registry <span>5 Entries</span></p>
+            <ul>
+              <li>Read</li>
+              <li>In Progress</li>
+              <li>To Read</li>
+            </ul>
+          </div>
+          <table>
+            <thead>
+              <tr class="table-heading">
+                <th>Title</th>
+                <th>Author</th>
+                <th>Category</th>
+                <th>Status</th>
+                <th class="rate-heading">Rate</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="read">
+                <td class="title">
+                  <span class="read-num-span">01</span
+                  ><span>Project Hail Mary <span>Sci-Fi Epic Novel</span></span>
+                </td>
+                <td><span class="author">Andy Weir</span></td>
+                <td><span class="category">Science Fiction</span></td>
+                <td><span class="status">Read</span></td>
+                <td>
+                  <span class="rate three">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </span>
+                </td>
+              </tr>
+
+              <tr class="in-progress">
+                <td class="title">
+                  <span class="in-progress-num-span">02</span
+                  ><span>Atomic Habitsspan<span>Ch. 14: The 2-Minute Rule</span></span>
+                </td>
+                <td><span class="author">James Clear</span></td>
+                <td><span class="category">Self-Improvement</span></td>
+                <td><span class="status">In Progress</span></td>
+                <td>
+                  <span class="rate">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </span>
+                </td>
+              </tr>
+
+              <tr class="to-read">
+                <td class="title">
+                  <span class="to-read-num-span">03</span
+                  ><span>Klara and the Sun<span>Queue Priority: Next Up</span></span>
+                </td>
+                <td><span class="author">Kazuo Ishiguro</span></td>
+                <td><span class="category">Literary Fiction</span></td>
+                <td><span class="status">To Read</span></td>
+                <td>
+                  <span class="rate">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </span>
+                </td>
+              </tr>
+
+              <tr class="read">
+                <td class="title">
+                  <span class="read-num-span">04</span
+                  ><span>Chip War<span>Technology & Geopolitics</span></span>
+                </td>
+                <td><span class="author">Chris Miller</span></td>
+                <td><span class="category">History & Tech</span></td>
+                <td><span class="status">Read</span></td>
+                <td>
+                  <span class="rate two">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </span>
+                </td>
+              </tr>
+
+              <tr class="read">
+                <td class="title">
+                  <span class="read-num-span">05</span
+                  ><span>The Psychology of Money<span>Timeless Lessons on Wealth</span></span>
+                </td>
+                <td><span class="author">Morgan Housel</span></td>
+                <td><span class="category">Finance</span></td>
+                <td><span class="status">Read</span></td>
+                <td>
+                  <span class="rate one">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="table-footer">
+            <p>
+              Rate indicator: Rating dots are activated exclusively for items marked with the
+              <span>Read</span> status.
+            </p>
+            <ul>
+              <li>Filled (Read)</li>
+              <li>Blank / Default</li>
+            </ul>
+          </div>
+        </div>
+      </main>
+      <footer>
+        <p>Reading Tracker Dashboard • Designed with custom gradient aesthetics</p>
+      </footer>
+    </div>
+  </body>
+</html>
