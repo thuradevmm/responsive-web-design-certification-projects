@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Landing Page</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header id="header">
+        <div class="header-wrapper">
+          <div class="brand-container">
+            <a href="#main-section">
+              <p>
+                <img
+                  id="header-img"
+                  src="https://plus.unsplash.com/premium_photo-1668902223932-672a0dfbc21b?q=80&w=1760&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                  alt="Brand Icon"
+                  loading="eager"
+                />Studio Apex
+              </p>
+            </a>
+          </div>
+
+          <nav id="nav-bar" class="nav-bar header-nav-bar">
+            <a class="nav-link" href="#video-section">Watch</a>
+            <a class="nav-link" href="#highlight-section">Highlights</a>
+            <a class="nav-link" href="#form-section">Inquire</a>
+          </nav>
+
+          <div class="user-container">
+            <div class="user-background">
+              <i class="fa-regular fa-user"></i>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main id="main-section">
+        <section class="main-section">
+          <div class="main-wrapper">
+            <div class="main-heading-container">
+              <p>INDEPENDENT STUDIO · ZURICH & NEW YORK</p>
+              <h1>Minimalist Video & Motion <br />Production.</h1>
+              <p>Purpose-driven visual narratives crafted with architectural restraint.</p>
+            </div>
+            <div class="main-button">
+              <button class="view-button"><i class="fa-solid fa-play"></i> View 2025 Reel</button>
+              <button class="project-button">Inquire Project</button>
+            </div>
+            <div class="main-feature mf1">
+              <p>FORMAT</p>
+              <h3>Cinema 8K</h3>
+              <p>Uncompromised RAW sensors</p>
+            </div>
+            <div class="main-feature mf2">
+              <p>STANDARD</p>
+              <h3>ACEScg</h3>
+              <p>Archival color pipelines</p>
+            </div>
+            <div class="main-feature mf3">
+              <p>RECOGNITION</p>
+              <h3>14 Awards</h3>
+              <p>Cannes Corporate & D&AD</p>
+            </div>
+            <div class="main-feature mf4">
+              <p>THROUGHPUT</p>
+              <h3>Zero Noise</h3>
+              <p>Max 8 commissions yearly</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="video-section" id="video-section">
+          <div class="video-wrapper">
+            <div class="video-heading">
+              <p>REEL #01<span>/</span><span>2025 SHOWCASE</span></p>
+              <h2>Featured Reel</h2>
+            </div>
+
+            <div class="video-content">
+              <p>
+                A high-velocity composite demonstrating structural rhythm, optical lighting, and
+                geometric timing.
+              </p>
+            </div>
+
+            <div class="video-player">
+              <video
+                poster="https://lh3.googleusercontent.com/aida-public/AB6AXuD9IGknCj1_5gXTIYGHqMMNTvHNgswh1gnr5JVbpNj5aDW-2SBS8EuigSx2bW6Iz3fU1lRsc-cmkUdYdkGTv5pz4lA40-AKBOmSSYTMzwhzUFImjUUoGZ9shVgcoNhZkgyeXvZ1WLmm0i35q_rSXT79_NZwX7mempVTxwy3GYGMisUmRJ2Zi74jSOC9lT-oWL1vlAxRGSqi8MjuvddXKbu-tnUsMKRH5RJKaK-cZhs"
+                id="video"
+              >
+                <source src="video.mp4" type="video/mp4" />
+                Your browser does not support HTML video.
+              </video>
+              <div class="controls">
+                <div class="video-info">
+                  <p>2025 SHOWREEL . 4K UHD</p>
+                  <p>2160p 60fps</p>
+                </div>
+
+                <div class="main-play-container">
+                  <button
+                    id="main-play"
+                    aria-label="Main play button play video"
+                    class="main-play-btn"
+                  >
+                    <i class="fa-solid fa-play"></i>
+                  </button>
+                </div>
+
+                <div class="control-bar">
+                  <div class="progress-bar-container">
+                    <input
+                      class="progress-bar"
+                      type="range"
+                      id="progress"
+                      min="0"
+                      max="100"
+                      value="50"
+                      aria-label="Video progress"
+                      style="--progress: 50%"
+                    />
+                  </div>
+                  <div class="control-items-container">
+                    <div class="secondary-play-container">
+                      <button
+                        class="secondary-play-button"
+                        id="secondary-play"
+                        aria-label="Secondary play button play video"
+                        class="secondary-play-btn"
+                      >
+                        <i class="fa-solid fa-play"></i>
+                      </button>
+                      <p class="current-play-time">
+                        <span>01:09</span><span>/</span><span>02:45</span>
+                      </p>
+                    </div>
+                    <div class="right-side-control-items">
+                      <div class="volume-container">
+                        <i class="fa-solid fa-volume-high"></i>
+                        <input
+                          class="volume"
+                          type="range"
+                          id="volume"
+                          min="0"
+                          max="1"
+                          step="0.05"
+                          value="0.8"
+                          aria-label="Volume"
+                          style="--volume-range: 80%"
+                        />
+                      </div>
+
+                      <button id="fullscreen" aria-label="Enter fullscreen" class="fullscreen">
+                        <i class="fa-solid fa-expand"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="highlight-section" id="highlight-section">
+          <div class="highlight-wrapper">
+            <div class="highlight-heading-container">
+              <div class="highlight-heading">
+                <p><span>CAPABILITIES</span><span>/</span><span>PILLARS</span></p>
+                <h2>Selected Highlights</h2>
+              </div>
+              <div class="highlight-description">
+                <p>
+                  A disciplined production model focused exclusively on clarify, pace, and
+                  execution.
+                </p>
+              </div>
+            </div>
+
+            <div class="highlight-box hb1">
+              <p class="hb-batch">PHASE 01</p>
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqG6gddJ5jQiwf7WiePHtseiP5-qFEQ2n_rViV5ignqo0HEqq9Vp9OQVUNCjSH103sKCyxFdubwo8sbLGTKX3hTKAt3a9NUsN2LF-y45OF8qCDM9_xgdOtW2hEHVC6Re1Cvdte7lw9CzFzAvTtxqtncek8ukC_E852LJnrgpb1kcTmI5FkyZkTcEDFMlx4LLr3RsTkxPJKp1zKMLkOQPTd6wf2IpjEMxwjVZoh2Os"
+                alt="Photo of phase 01"
+                loading="lazy"
+              />
+              <div class="highlight-box-content-container">
+                <div class="highlight-box-content">
+                  <p class="hb-sub-heading">CONCEPTUAL SCOPE</p>
+                  <h3 class="hb-heading">01 / Direction</h3>
+                  <p class="hb-description">
+                    Creative direction & storyboard formulation. Structural narrative architecture
+                    designed to strip away non-essential clutter.
+                  </p>
+                </div>
+                <button class="hb-button">
+                  Treatment & Scripts <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="highlight-box hb2">
+              <p class="hb-batch">PHASE 02</p>
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP_QZe70oHvfQdyWiFM-95F7PDUOXRo0tOAQP0eFnOwRNNDKadhB9ElM_x_nxXNKdCIhSv0w6er3dRKBtMpLI4SYBRfP-RbPsdtvReDwyHkjp9bV-OKpRGjbr4VV2CNRzmQ_zBe7HqPa1U3lFVfb6oUWNW9yJBENGsiU9j71jGl7WoBZWwn_FjxrJxU-dhW3ZoPBqMibFUOpeVMdPPWgFZQTkaclHApDICkQPC7LM"
+                alt="Photo of phase 02"
+                loading="lazy"
+              />
+              <div class="highlight-box-content-container">
+                <div class="highlight-box-content">
+                  <p class="hb-sub-heading">PRINCIPAL PHOTOGRAPHY</p>
+                  <h3 class="hb-heading">02 / Cinematography</h3>
+                  <p class="hb-description">
+                    High-fidelity visual capture & lighting. Deliberate, calibrated framing
+                    engineered for timeless aesthetic longevity.
+                  </p>
+                </div>
+                <button class="hb-button">
+                  Arri & Cooke Glass <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="highlight-box hb3">
+              <p class="hb-batch">PHASE 03</p>
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGnhme0NoUOX8yPC2PU6aZLDFeTsYFv-fEib3-NUdNyhUjYbqDG8DTUZD16skMlDZyu7lqVwwRHlpzK5xjSGun_qRmfOFnnYtlQ8E79lfHHpCQMhm-Z73BfLLsTGO5LWKOQTEWCE1M8yQUcNCilRB2COurqLxUDGgSjgFh6THrD2KXSxQqhhJMXOwODB-1qfYzzYKx0GciLvhYcr4Tvm-aC3kjYSO21N-NG0KkuvY"
+                alt="Photo of phase 03"
+                loading="lazy"
+              />
+              <div class="highlight-box-content-container">
+                <div class="highlight-box-content">
+                  <p class="hb-sub-heading">ASSEMBLY & FINISH</p>
+                  <h3 class="hb-heading">03 / Post-Production</h3>
+                  <p class="hb-description">
+                    Precision editing, color grading & sound design. Rhythmic cadence aligned with
+                    architectural score creation.
+                  </p>
+                </div>
+                <button class="hb-button">
+                  Dolby Atmos & SDR/HDR <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="form-section" id="form-section">
+          <div class="form-wrapper">
+            <div class="form-content-container">
+              <p class="fc-sub-heading">
+                <span>COLLABORATION</span><span>/</span><span>NEW COMMISIONS</span>
+              </p>
+              <h2 class="fc-heading">Start a Conversation</h2>
+              <p class="fc-description">
+                We partner with design-led institutions, architects, and discerning commercial
+                founders. Tell us about your timeline, format requirements, and target goals.
+              </p>
+
+              <div class="form-info-box">
+                <div class="fib-item">
+                  <div class="fib-item-icon"><i class="fa-regular fa-clock"></i></div>
+                  <div class="fb-item-content">
+                    <p>TURNAROUND TIME</p>
+                    <p>4 - 6 Weeks Typical</p>
+                  </div>
+                </div>
+                <div class="fib-item">
+                  <div class="fib-item-icon"><i class="fa-regular fa-envelope"></i></div>
+                  <div class="fb-item-content">
+                    <p>DIRECT DESK</p>
+                    <p class="fib-item-email">production@studioapex.co</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-container">
+              <form id="form" action="https://www.freecodecamp.org/email-submit" method="POST">
+                <div class="form-item">
+                  <label for="name">Full Name *</label>
+                  <input type="text" required id="name" placeholder="Elena Rostova" name="name" />
+                </div>
+
+                <div class="form-item">
+                  <label for="email">Work Email *</label>
+                  <input
+                    type="email"
+                    id="email"
+                    placeholder="elena@rostova-design.com"
+                    name="email"
+                  />
+                </div>
+
+                <div class="form-item">
+                  <label>Project Scope *</label>
+                  <div class="radio-item-container">
+                    <label class="radio-item">
+                      <input
+                        type="radio"
+                        name="project-scope"
+                        id="project-scope"
+                        value="brand-film"
+                        checked
+                      />
+                      <span>Brand Film</span>
+                    </label>
+                    <label class="radio-item">
+                      <input
+                        type="radio"
+                        name="project-scope"
+                        id="project-scope"
+                        value="commercial"
+                      />
+                      <span>Commercial</span>
+                    </label>
+                    <label class="radio-item">
+                      <input
+                        type="radio"
+                        name="project-scope"
+                        id="project-scope"
+                        value="motion-identity"
+                      />
+                      <span>Motion Identity</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="form-item">
+                  <label for="message">Message & Timeline Details *</label>
+                  <textarea
+                    name="message"
+                    id="message"
+                    placeholder="Briefly describe your objectives. Intended distribution channels, and target delivery window..."
+                  ></textarea>
+                </div>
+
+                <div class="send-message-item">
+                  <p>Encrypted submission. Response within 24 hours.</p>
+                  <div class="send-messsage-container">
+                    <input type="submit" value="Send Message" id="submit" />
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="footer">
+        <div class="footer-wrapper">
+          <div class="footer-heading">
+            <p>Studio Apex</p>
+            <p>&#169; 2024 Studio Apex. All rights reserved.</p>
+          </div>
+          <nav class="nav-bar footer-nav-bar">
+            <a class="nav-link" href="#video-section">Watch</a>
+            <a class="nav-link" href="#highlight-section">Highlights</a>
+            <a class="nav-link" href="#form-section">Inquire</a>
+          </nav>
+          <div class="social footer-social">
+            <p>TWITTER</p>
+            <div class="dot"></div>
+            <p>LINKEDIN</p>
+            <div class="dot"></div>
+            <p>INSTAGRAM</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
