@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-heading">
+        <h1 id="title">Listening Room Reservation</h1>
+        <p id="description">
+          An intimate twelve-seat acoustic salon dedicated to unhurried vinyl playback and
+          reel-to-reel recordings. Reserve your seat for this week's evening program below.
+        </p>
+      </div>
+      <form id="survey-form" class="form-container">
+        <label id="name-label" class="item full-name-item">
+          Full name
+          <input required type="text" id="name" name="full-name" placeholder="Clara Vance" />
+        </label>
+        <label id="email-label" class="item email-item">
+          Email address
+          <input
+            required
+            type="email"
+            id="email"
+            name="email"
+            placeholder="clara@ateliervance.org"
+          />
+        </label>
+        <label id="number-label" class="item number-of-seats-item">
+          Number of seats
+          <input
+            type="number"
+            id="number"
+            name="number-of-seats"
+            min="1"
+            max="5"
+            placeholder="2"
+            required
+          />
+        </label>
+        <label class="item listening-session-item">
+          Listening session
+          <div class="dropdown-wrapper">
+            <select id="dropdown" required>
+              <option value="" disabled selected hidden>Choose an evening program</option>
+              <option value="19:00-ambient-and-tape-loops">
+                19:00 &mdash; Ambient & Tape Loops
+              </option>
+              <option value="20:30-late-modal-jazz">20:30 &mdash; Late Modal Jazz</option>
+              <option value="22:00-solo-cello-and-electronics">
+                22:00 &mdash; Solo Cello & Electronics
+              </option>
+            </select>
+            <i class="fa-solid fa-angle-down"></i>
+          </div>
+        </label>
+        <label class="item notes-item">
+          Acoustic notes or requests
+          <textarea
+            placeholder="Let us know about accessibility needs or vinyl requests for the intermission."
+            required
+          ></textarea>
+        </label>
+        <div class="item seating-preference-item">
+          <p>Seating preference</p>
+          <label>
+            <input
+              type="radio"
+              id="center-acoustic-sweet-spot"
+              value="center-acoustic-sweet-spot"
+              name="seating-preference"
+              checked
+            />
+            Center acoustic sweet spot
+          </label>
+          <label>
+            <input
+              type="radio"
+              id="quiet-corner-lounge"
+              value="quiet-corner-lounge"
+              name="seating-preference"
+            />
+            Quiet corner lounge
+          </label>
+        </div>
+        <div class="item session-preferences-item">
+          <p>Session preferences</p>
+          <label>
+            <input
+              type="checkbox"
+              id="silence-all-devices-during-playback"
+              value="silence-all-devices-during-playback"
+              name="session-preferences"
+              checked
+            />
+            Silence all devices during playback
+          </label>
+          <label>
+            <input
+              type="checkbox"
+              id="send-a-two-hour-reminder-email"
+              value="send-a-two-hour-reminder-email"
+              name="session-preferences"
+            />
+            Send a two-hour reminder email
+          </label>
+        </div>
+        <div class="item submit-item">
+          <button type="submit" id="submit">Reserve listening seat</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
