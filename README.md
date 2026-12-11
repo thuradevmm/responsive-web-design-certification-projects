@@ -10,6 +10,7 @@ A collection of projects built as part of the **FreeCodeCamp Responsive Web Desi
 - [Technical Documentation Page](#-technical-documentation-page)
 - [Form](#-form)
 - [Tribute Page](#-tribute-page)
+- [Personal Portfolio](#-personal-portfolio)
 
 ---
 
@@ -58,6 +59,14 @@ A responsive listening room reservation form with validated inputs, seating pref
 A tribute page honoring Marie Curie's scientific achievements, featuring her biography, major discoveries, and historical milestones.
 
 ![Tribute Page Screenshot](images/tribute.png)
+
+---
+
+## 💼 Personal Portfolio
+
+A designer portfolio showcasing selected projects, an introduction, and contact information in a clean, editorial layout.
+
+![Personal Portfolio Screenshot](images/personal-portfolio.png)
 
 ---
 
