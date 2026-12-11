@@ -9,6 +9,7 @@ A collection of projects built as part of the **FreeCodeCamp Responsive Web Desi
 - [Card Page](#-card-page)
 - [Technical Documentation Page](#-technical-documentation-page)
 - [Form](#-form)
+- [Tribute Page](#-tribute-page)
 
 ---
 
@@ -49,6 +50,14 @@ A technical documentation page featuring structured content and navigation for a
 A responsive listening room reservation form with validated inputs, seating preferences, session options, and accessible form controls.
 
 ![Form Screenshot](images/form.png)
+
+---
+
+## 🏛️ Tribute Page
+
+A tribute page honoring Marie Curie's scientific achievements, featuring her biography, major discoveries, and historical milestones.
+
+![Tribute Page Screenshot](images/tribute.png)
 
 ---
 
